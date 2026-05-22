@@ -1,0 +1,176 @@
+/* font */
+/* reset dasar: menyamatan format default Browser(lebar setiap elemen sudah mencakup pading border) */
+css * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+/* mengatur judul dan subjudul */
+h1,
+h2,
+h3 {
+    color: #f1f5f9;
+}
+
+/* link */
+a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+/* :hover --> saat kursor diarahkan ke link */
+a:hover {
+    color: #93c5fd;
+}
+
+/* garis pemisah */
+hr {
+    border: none;
+    border-top: 1px solid#334155;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+/* class */
+/* margin padding */
+header {
+    padding: 24px;
+    border-bottom: 1px solid #334155;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 0.875rem;
+    margin-bottom: 12px;
+}
+
+nav a.active {
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+.hero {
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 1.75rem;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+.section {
+    padding: 32px 24px;
+    border-top: 1px solid #334155;
+}
+
+.section-desc {
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+/* card */
+.card {
+    background-color: #1e293b;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    /* membuat sudut membulat */
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* list */
+ol,
+ul {
+    padding-left: 24px;
+}
+
+li strong {
+    color: #f1f5f9;
+}
+
+/* footer */
+footer {
+    padding: 24px;
+    border-top: 1px solid #334155;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* membangun container utama */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* navbar dengan css flexbox */
+.navbar {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 16PX 0;
+}
+.navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #f1f5f9;
+}
+nav a {
+    margin-left: 16px;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+nav a:hover,
+nav a.active {
+    color: #f1f5f9;
+}
